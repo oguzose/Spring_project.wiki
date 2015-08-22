@@ -1,1 +1,1 @@
-LYK Camp Application
+LYK Camp Application - Spring MVC
